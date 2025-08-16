@@ -1,0 +1,97 @@
+/* Custom styles for SuperMart */
+
+/* Body and general styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-top: 56px; /* For fixed navbar */
+    background-color: #f8f9fc; /* Soft light background */
+}
+
+/* Navbar customization */
+.navbar {
+    background-color: #0d3b66 !important; /* Deep blue */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+
+.navbar .nav-link,
+.navbar-brand {
+    color: #ffffff !important;
+}
+
+.navbar .nav-link:hover {
+    color: #f4d35e !important; /* Warm gold on hover */
+}
+
+/* Carousel customization */
+.carousel {
+    margin-bottom: 20px;
+}
+
+.carousel-item img {
+    height: 400px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* Card customization */
+.card {
+    transition: transform 0.3s;
+    border: none;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+    background-color: #ffffff;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.18);
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-title {
+    color: #0d3b66;
+}
+
+.btn-primary {
+    background-color: #ee6c4d;
+    border-color: #ee6c4d;
+}
+
+.btn-primary:hover {
+    background-color: #d45b3c;
+    border-color: #d45b3c;
+}
+
+/* Footer customization */
+footer {
+    background-color: #0d3b66 !important;
+    color: #ffffff;
+}
+
+footer a {
+    color: #f4d35e;
+}
+
+footer a:hover {
+    color: #ffffff;
+}
+
+/* Form customization */
+.form-control:focus {
+    border-color: #ee6c4d;
+    box-shadow: 0 0 0 0.25rem rgba(238, 108, 77, 0.25);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 300px;
+    }
+    
+    .card-img-top {
+        height: 150px;
+    }
+}
